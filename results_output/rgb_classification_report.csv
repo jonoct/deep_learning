@@ -1,0 +1,10 @@
+,precision,recall,f1-score,support
+BackhandDrive,1.0,1.0,1.0,4.0
+ForehandDrive,1.0,1.0,1.0,3.0
+HightossLoop,1.0,1.0,1.0,1.0
+LongPush,1.0,1.0,1.0,1.0
+ShortPlacement,1.0,1.0,1.0,2.0
+Smash,1.0,1.0,1.0,3.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,14.0
+weighted avg,1.0,1.0,1.0,14.0

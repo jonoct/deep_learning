@@ -1,0 +1,7 @@
+,BackhandDrive,ForehandDrive,HightossLoop,LongPush,ShortPlacement,Smash
+BackhandDrive,2,1,0,1,0,0
+ForehandDrive,0,3,0,0,0,0
+HightossLoop,0,0,0,0,0,1
+LongPush,0,0,0,1,0,0
+ShortPlacement,0,0,0,0,2,0
+Smash,0,0,0,0,0,3

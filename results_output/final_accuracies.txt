@@ -1,0 +1,4 @@
+Final Pose Val Accuracy: 0.7857142857142857
+Best Pose Val Accuracy: 0.8571428571428571
+Final RGB Val Accuracy: 1.0
+Best RGB Val Accuracy: 1.0

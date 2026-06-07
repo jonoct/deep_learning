@@ -1,0 +1,7 @@
+Action,Pose_F1,RGB_F1,Better
+BackhandDrive,0.6666666666666666,1.0,RGB
+ForehandDrive,0.8571428571428571,1.0,RGB
+HightossLoop,0.0,1.0,RGB
+LongPush,0.6666666666666666,1.0,RGB
+ShortPlacement,1.0,1.0,RGB
+Smash,0.8571428571428571,1.0,RGB
